@@ -173,6 +173,8 @@ A identidade está aplicada em todas as páginas por meio de [`backend/templates
 
 ## 4. Pitch inicial
 
+> **Apresentação final:** [slides (PDF)](apresentacao/sauday-slides.pdf) e [vídeo de demonstração (2 min)](apresentacao/sauday-video-demonstracao.mp4).
+
 Esquecer uma consulta parece pouco, mas, somado, vira vaga ociosa no sistema de saúde e cuidado interrompido para o paciente. O Sauday resolve isso de forma simples: você registra o compromisso uma vez e ele avisa na hora certa.
 
 **Diferencial:** foco único em agendamentos de saúde, lembrete configurável por compromisso, avisos registrados que nunca se duplicam e uma interface leve e acolhedora, sem a complexidade de um sistema hospitalar.
@@ -250,6 +252,7 @@ sauday/
 │   ├── js/                 # nucleo.js (todas as páginas), agenda.js, historico.js e sw.js
 │   └── img/                # logo oficial e favicons
 ├── database/               # banco local (não versionado)
+├── apresentacao/          # slides da apresentação final e vídeo de demonstração
 ├── docs/                   # documentação teórica na ABNT, em PDF e Word (requisitos, diagramas, banco de dados)
 ├── requirements.txt
 └── README.md
@@ -273,4 +276,5 @@ sauday/
 | Alpha 0.1 | Logo oficial, página Sobre, edição de compromissos, central de avisos, notificações do navegador e estados de carregamento | Concluída |
 | Versão 1.0 | Histórico de cuidados, notificação por compromisso, datas só de agora em diante no horário de Brasília, notificações no minuto exato, nova interface com janelas e exportação para calendário | Concluída |
 | Documentação teórica | Público-alvo, objetivos, requisitos, engenharia de software, banco de dados, fluxogramas e UI/UX, nas normas da ABNT: [PDF](docs/sauday-documentacao-teorica.pdf) e [Word](docs/sauday-documentacao-teorica.docx) | Concluída |
-| Checkpoint 2 | Protótipo com fluxo principal navegável, README com prints e vídeo de demonstração | Concluída |
+| Checkpoint 2 | Protótipo com fluxo principal navegável, README com prints e vídeo de demonstração: [vídeo](apresentacao/sauday-video-demonstracao.mp4) | Concluída |
+| Slides da apresentação final | Problema, público, solução, diferencial, tecnologias e próximos passos: [PDF](apresentacao/sauday-slides.pdf) | Concluída |
